@@ -27,6 +27,8 @@ Sample interface.
   end
 ```
 
+For a variation on this library, please see "rubycube" at https://github.com/oogway/rubycube.
+
 For a very Ruby-like language that effectively implemented interfaces, please see Crystal's `abstract` keyword:
 
 https://crystal-lang.org/reference/1.4/syntax_and_semantics/virtual_and_abstract_types.html
