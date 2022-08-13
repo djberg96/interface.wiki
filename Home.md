@@ -6,7 +6,7 @@ Anyway, here you go.
 
 Sample interface.
 
-```  
+```ruby  
   require 'interface'
 	
   MyInterface = interface{
