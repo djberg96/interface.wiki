@@ -32,3 +32,7 @@ For a variation on this library, please see "rubycube" at https://github.com/oog
 For a very Ruby-like language that effectively implemented interfaces, please see Crystal's `abstract` keyword:
 
 https://crystal-lang.org/reference/1.4/syntax_and_semantics/virtual_and_abstract_types.html
+
+## AI Enhancements
+
+As of version 1.2.0, you no longer have to defer the `implements` declaration until after method declarations. This, and some general refactoring, is courtesy of Ruby's `TracePoint` class and Claude Sonnet 4.
